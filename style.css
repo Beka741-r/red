@@ -1,0 +1,15 @@
+ h1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #learn-more {
+            background-color: blue;
+            color: white;
+            padding: 5px 5px;
+        }
+        #shop {
+            background-color: white;
+            color: blue;
+            padding: 5px 5px;
+        }
